@@ -3,6 +3,7 @@
 ## 1. Información General del Equipo
 
 | Nombre y Apellido | Legajo | Usuario Discord |
+| :--- | :--- | :--- |
 | **Baiza Gianluca Joaquin** | 34095 | gianjb |
 | **Ballario Santiago** | 34480 | santiballario |
 | **Hillar Juan Cruz** | 32177 | juanhillar |
