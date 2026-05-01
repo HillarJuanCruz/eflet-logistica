@@ -1,11 +1,12 @@
-# Eflet - Sistema de Gestión Logística Farmacéutica
+# Eflet - Sistema de Gestión Logística 
 
 ## 1. Información General del Equipo
 
 | Nombre y Apellido | Legajo | Usuario Discord |
-| :--- | :--- | :--- |
 | **Baiza Gianluca Joaquin** | 34095 | gianjb |
+| **Ballario Santiago** | 34480 | santiballario |
 | **Hillar Juan Cruz** | 32177 | juanhillar |
+| **Stefano Lautaro Diaz** | 34356 | - |
 
 *   **Comisión:** S31
 *   **URL del Repositorio:** [https://github.com/HillarJuanCruz/eflet-logistica/](https://github.com/HillarJuanCruz/eflet-logistica/)
@@ -39,6 +40,7 @@ Digitalizar la gestión operativa de la flota propia para optimizar el despacho 
 ### Funcionalidades Principales (En el Alcance)
 *   **Gestión de Flota Propia:** Alta, baja y modificación de camionetas, registrando carga máxima y vencimiento de VTV.
 *   **Gestión de Hojas de Ruta (Viajes):** Creación de un viaje asociando un vehículo, un conductor y una lista de destinos (direcciones de farmacias).
+*   **Gestión de Conductores:** Registro de personal habilitado para el transporte, incluyendo datos personales básicos, estado de disponibilidad y control de vencimiento de la licencia de conducir.
 *   **Control de Estados del Envío:** Registro de estados por parte del conductor: *"En Depósito"*, *"En Viaje"*, *"Entregado"* y *"Finalizado"*.
 *   **Registro de Auditoría de Vehículo:** Carga obligatoria de kilometraje antes de salir y al regresar, para calcular el uso de la unidad.
 *   **Gestión de Incidentes Básicos:** El conductor podrá marcar una entrega como "No entregada" seleccionando un motivo predefinido (Ej: Local cerrado, Dirección incorrecta).
